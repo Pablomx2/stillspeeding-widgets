@@ -10,6 +10,20 @@
   },
   "videos": [
     {
+      "video": "https://www.instagram.com/p/DgdCoOrOkBU/",
+      "title": "Dune Part 3 Q&A",
+      "meta": "EPK Content",
+      "thumbnail": "covers/dune-part-3-qa-frame-gjcjz.jpg",
+      "coverPos": "50.0% 42.5%"
+    },
+    {
+      "video": "https://www.instagram.com/p/Dfr8xNyhOPF/",
+      "title": "Kalshi x Brenden Theatres",
+      "meta": "Commercial",
+      "thumbnail": "covers/ig-Dfr8xNyhOPF.jpg",
+      "coverPos": "50.0% 37.2%"
+    },
+    {
       "video": "https://www.instagram.com/p/DgsfMLOT43y/",
       "title": "Sonic the Hedgehog 4",
       "meta": "Commercial",
@@ -81,6 +95,12 @@
       "meta": "Youtube Content",
       "thumbnail": "covers/yt-NLDida6fglw.jpg",
       "wiki": "Project Hail Mary (film)"
+    },
+    {
+      "video": "https://www.instagram.com/p/Df-WRwNvRIt/",
+      "title": "micro1 x Bruce Buffer",
+      "meta": "Commercial",
+      "thumbnail": "covers/ig-Df-WRwNvRIt.jpg"
     },
     {
       "video": "https://www.youtube.com/watch?v=I-rOF9se14w",
